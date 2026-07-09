@@ -1,0 +1,7 @@
+# Structured Learning
+outputs/*.md
+!outputs/INDEX.md
+knowledge_graph.json
+__pycache__/
+*.pyc
+.DS_Store
